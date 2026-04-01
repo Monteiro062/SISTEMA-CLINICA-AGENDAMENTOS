@@ -1,0 +1,5 @@
+flask
+flask-cors
+werkzeug
+sqlite3
+requests
